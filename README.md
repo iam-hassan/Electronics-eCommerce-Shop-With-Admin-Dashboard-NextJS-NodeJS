@@ -1,3 +1,8 @@
+<!-- imported-from-upstream -->
+**Originally created by [@Kuzma02](https://github.com/Kuzma02) in [Kuzma02/Electronics-eCommerce-Shop-With-Admin-Dashboard-NextJS-NodeJS](https://github.com/Kuzma02/Electronics-eCommerce-Shop-With-Admin-Dashboard-NextJS-NodeJS).** Imported under the **MIT** license with the original commit history, license, and credits preserved.
+
+---
+
 <h1>Electronics eCommerce Shop With Admin Dashboard in Next.js and Node.js</h1>
 
 [![Sponsored by Aleksandar Kuzmanović. Explore 158 storefront designs, preview an electronics catalogue, or hire me to adapt and launch your store.](assets/enterprise-solutions.svg)](https://www.kuzmanovicaleksandar.com/en/enterprise-solutions)
